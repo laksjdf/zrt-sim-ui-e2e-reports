@@ -99,7 +99,7 @@ Call log:
                   - generic [ref=e76]: 操作
           - table [ref=e81]:
             - rowgroup [ref=e88]:
-              - row "local-admin 本地管理员 管理员 管理员 2026-12-17 07:38:26 移除" [ref=e89]:
+              - row "local-admin 本地管理员 管理员 管理员 2026-12-22 07:52:50 移除" [ref=e89]:
                 - cell "local-admin" [ref=e90]:
                   - generic [ref=e91]: local-admin
                 - cell "本地管理员" [ref=e92]:
@@ -112,11 +112,11 @@ Call log:
                       - option "开发运维"
                       - option "普通用户"
                     - button "管理员" [ref=e97] [cursor=pointer]
-                - cell "2026-12-17 07:38:26" [ref=e98]:
-                  - generic [ref=e99]: 2026-12-17 07:38:26
+                - cell "2026-12-22 07:52:50" [ref=e98]:
+                  - generic [ref=e99]: 2026-12-22 07:52:50
                 - cell "移除" [ref=e100]:
                   - button "移除" [ref=e102] [cursor=pointer]
-              - row "e2e-admin E2E Admin 管理员 管理员 2026-12-17 07:38:30 移除" [ref=e103]:
+              - row "e2e-admin E2E Admin 管理员 管理员 2026-12-22 07:52:53 移除" [ref=e103]:
                 - cell "e2e-admin" [ref=e104]:
                   - generic [ref=e105]: e2e-admin
                 - cell "E2E Admin" [ref=e106]:
@@ -129,15 +129,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户"
                     - button "管理员" [ref=e111] [cursor=pointer]
-                - cell "2026-12-17 07:38:30" [ref=e112]:
-                  - generic [ref=e113]: 2026-12-17 07:38:30
+                - cell "2026-12-22 07:52:53" [ref=e112]:
+                  - generic [ref=e113]: 2026-12-22 07:52:53
                 - cell "移除" [ref=e114]:
                   - button "移除" [ref=e116] [cursor=pointer]
-              - row "pw_0_1797464314873 pw_user_0_1797464314873 普通用户 普通用户 2026-12-17 07:38:37 移除" [ref=e117]:
-                - cell "pw_0_1797464314873" [ref=e118]:
-                  - generic [ref=e119]: pw_0_1797464314873
-                - cell "pw_user_0_1797464314873" [ref=e120]:
-                  - generic [ref=e121]: pw_user_0_1797464314873
+              - row "pw_0_1797897178218 pw_user_0_1797897178218 普通用户 普通用户 2026-12-22 07:53:00 移除" [ref=e117]:
+                - cell "pw_0_1797897178218" [ref=e118]:
+                  - generic [ref=e119]: pw_0_1797897178218
+                - cell "pw_user_0_1797897178218" [ref=e120]:
+                  - generic [ref=e121]: pw_user_0_1797897178218
                 - cell "普通用户 普通用户" [ref=e122]:
                   - generic [ref=e123]:
                     - combobox [ref=e124] [cursor=pointer]:
@@ -146,15 +146,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e125] [cursor=pointer]
-                - cell "2026-12-17 07:38:37" [ref=e126]:
-                  - generic [ref=e127]: 2026-12-17 07:38:37
+                - cell "2026-12-22 07:53:00" [ref=e126]:
+                  - generic [ref=e127]: 2026-12-22 07:53:00
                 - cell "移除" [ref=e128]:
                   - button "移除" [ref=e130] [cursor=pointer]
-              - row "pw_0_1797464334222 pw_user_0_1797464334222 普通用户 普通用户 2026-12-17 07:38:54 移除" [ref=e131]:
-                - cell "pw_0_1797464334222" [ref=e132]:
-                  - generic [ref=e133]: pw_0_1797464334222
-                - cell "pw_user_0_1797464334222" [ref=e134]:
-                  - generic [ref=e135]: pw_user_0_1797464334222
+              - row "pw_0_1797897193398 pw_user_0_1797897193398 普通用户 普通用户 2026-12-22 07:53:13 移除" [ref=e131]:
+                - cell "pw_0_1797897193398" [ref=e132]:
+                  - generic [ref=e133]: pw_0_1797897193398
+                - cell "pw_user_0_1797897193398" [ref=e134]:
+                  - generic [ref=e135]: pw_user_0_1797897193398
                 - cell "普通用户 普通用户" [ref=e136]:
                   - generic [ref=e137]:
                     - combobox [ref=e138] [cursor=pointer]:
@@ -163,15 +163,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e139] [cursor=pointer]
-                - cell "2026-12-17 07:38:54" [ref=e140]:
-                  - generic [ref=e141]: 2026-12-17 07:38:54
+                - cell "2026-12-22 07:53:13" [ref=e140]:
+                  - generic [ref=e141]: 2026-12-22 07:53:13
                 - cell "移除" [ref=e142]:
                   - button "移除" [ref=e144] [cursor=pointer]
-              - row "pw_0_1797464336972 pw_user_0_1797464336972 普通用户 普通用户 2026-12-17 07:38:57 移除" [ref=e145]:
-                - cell "pw_0_1797464336972" [ref=e146]:
-                  - generic [ref=e147]: pw_0_1797464336972
-                - cell "pw_user_0_1797464336972" [ref=e148]:
-                  - generic [ref=e149]: pw_user_0_1797464336972
+              - row "pw_0_1797897194582 pw_user_0_1797897194582 普通用户 普通用户 2026-12-22 07:53:14 移除" [ref=e145]:
+                - cell "pw_0_1797897194582" [ref=e146]:
+                  - generic [ref=e147]: pw_0_1797897194582
+                - cell "pw_user_0_1797897194582" [ref=e148]:
+                  - generic [ref=e149]: pw_user_0_1797897194582
                 - cell "普通用户 普通用户" [ref=e150]:
                   - generic [ref=e151]:
                     - combobox [ref=e152] [cursor=pointer]:
@@ -180,15 +180,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e153] [cursor=pointer]
-                - cell "2026-12-17 07:38:57" [ref=e154]:
-                  - generic [ref=e155]: 2026-12-17 07:38:57
+                - cell "2026-12-22 07:53:14" [ref=e154]:
+                  - generic [ref=e155]: 2026-12-22 07:53:14
                 - cell "移除" [ref=e156]:
                   - button "移除" [ref=e158] [cursor=pointer]
-              - row "pw_0_1797464339056 pw_user_0_1797464339056 普通用户 普通用户 2026-12-17 07:38:59 移除" [ref=e159]:
-                - cell "pw_0_1797464339056" [ref=e160]:
-                  - generic [ref=e161]: pw_0_1797464339056
-                - cell "pw_user_0_1797464339056" [ref=e162]:
-                  - generic [ref=e163]: pw_user_0_1797464339056
+              - row "pw_0_1797897195633 pw_user_0_1797897195633 普通用户 普通用户 2026-12-22 07:53:15 移除" [ref=e159]:
+                - cell "pw_0_1797897195633" [ref=e160]:
+                  - generic [ref=e161]: pw_0_1797897195633
+                - cell "pw_user_0_1797897195633" [ref=e162]:
+                  - generic [ref=e163]: pw_user_0_1797897195633
                 - cell "普通用户 普通用户" [ref=e164]:
                   - generic [ref=e165]:
                     - combobox [ref=e166] [cursor=pointer]:
@@ -197,15 +197,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e167] [cursor=pointer]
-                - cell "2026-12-17 07:38:59" [ref=e168]:
-                  - generic [ref=e169]: 2026-12-17 07:38:59
+                - cell "2026-12-22 07:53:15" [ref=e168]:
+                  - generic [ref=e169]: 2026-12-22 07:53:15
                 - cell "移除" [ref=e170]:
                   - button "移除" [ref=e172] [cursor=pointer]
-              - row "pw_0_1797464340384 pw_user_0_1797464340384 普通用户 普通用户 2026-12-17 07:39:01 移除" [ref=e173]:
-                - cell "pw_0_1797464340384" [ref=e174]:
-                  - generic [ref=e175]: pw_0_1797464340384
-                - cell "pw_user_0_1797464340384" [ref=e176]:
-                  - generic [ref=e177]: pw_user_0_1797464340384
+              - row "pw_0_1797897196285 pw_user_0_1797897196285 普通用户 普通用户 2026-12-22 07:53:16 移除" [ref=e173]:
+                - cell "pw_0_1797897196285" [ref=e174]:
+                  - generic [ref=e175]: pw_0_1797897196285
+                - cell "pw_user_0_1797897196285" [ref=e176]:
+                  - generic [ref=e177]: pw_user_0_1797897196285
                 - cell "普通用户 普通用户" [ref=e178]:
                   - generic [ref=e179]:
                     - combobox [ref=e180] [cursor=pointer]:
@@ -214,15 +214,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e181] [cursor=pointer]
-                - cell "2026-12-17 07:39:01" [ref=e182]:
-                  - generic [ref=e183]: 2026-12-17 07:39:01
+                - cell "2026-12-22 07:53:16" [ref=e182]:
+                  - generic [ref=e183]: 2026-12-22 07:53:16
                 - cell "移除" [ref=e184]:
                   - button "移除" [ref=e186] [cursor=pointer]
-              - row "pw_0_1797464371363 pw_user_0_1797464371363 普通用户 普通用户 2026-12-17 07:39:32 移除" [ref=e187]:
-                - cell "pw_0_1797464371363" [ref=e188]:
-                  - generic [ref=e189]: pw_0_1797464371363
-                - cell "pw_user_0_1797464371363" [ref=e190]:
-                  - generic [ref=e191]: pw_user_0_1797464371363
+              - row "pw_0_1797897220162 pw_user_0_1797897220162 普通用户 普通用户 2026-12-22 07:53:40 移除" [ref=e187]:
+                - cell "pw_0_1797897220162" [ref=e188]:
+                  - generic [ref=e189]: pw_0_1797897220162
+                - cell "pw_user_0_1797897220162" [ref=e190]:
+                  - generic [ref=e191]: pw_user_0_1797897220162
                 - cell "普通用户 普通用户" [ref=e192]:
                   - generic [ref=e193]:
                     - combobox [ref=e194] [cursor=pointer]:
@@ -231,15 +231,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e195] [cursor=pointer]
-                - cell "2026-12-17 07:39:32" [ref=e196]:
-                  - generic [ref=e197]: 2026-12-17 07:39:32
+                - cell "2026-12-22 07:53:40" [ref=e196]:
+                  - generic [ref=e197]: 2026-12-22 07:53:40
                 - cell "移除" [ref=e198]:
                   - button "移除" [ref=e200] [cursor=pointer]
-              - row "pw_0_1797464414219 pw_user_0_1797464414219 普通用户 普通用户 2026-12-17 07:40:15 移除" [ref=e201]:
-                - cell "pw_0_1797464414219" [ref=e202]:
-                  - generic [ref=e203]: pw_0_1797464414219
-                - cell "pw_user_0_1797464414219" [ref=e204]:
-                  - generic [ref=e205]: pw_user_0_1797464414219
+              - row "pw_0_1797897244966 pw_user_0_1797897244966 普通用户 普通用户 2026-12-22 07:54:05 移除" [ref=e201]:
+                - cell "pw_0_1797897244966" [ref=e202]:
+                  - generic [ref=e203]: pw_0_1797897244966
+                - cell "pw_user_0_1797897244966" [ref=e204]:
+                  - generic [ref=e205]: pw_user_0_1797897244966
                 - cell "普通用户 普通用户" [ref=e206]:
                   - generic [ref=e207]:
                     - combobox [ref=e208] [cursor=pointer]:
@@ -248,15 +248,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e209] [cursor=pointer]
-                - cell "2026-12-17 07:40:15" [ref=e210]:
-                  - generic [ref=e211]: 2026-12-17 07:40:15
+                - cell "2026-12-22 07:54:05" [ref=e210]:
+                  - generic [ref=e211]: 2026-12-22 07:54:05
                 - cell "移除" [ref=e212]:
                   - button "移除" [ref=e214] [cursor=pointer]
-              - row "pw_0_1797464416500 pw_user_0_1797464416500 普通用户 普通用户 2026-12-17 07:40:17 移除" [ref=e215]:
-                - cell "pw_0_1797464416500" [ref=e216]:
-                  - generic [ref=e217]: pw_0_1797464416500
-                - cell "pw_user_0_1797464416500" [ref=e218]:
-                  - generic [ref=e219]: pw_user_0_1797464416500
+              - row "pw_0_1797897246114 pw_user_0_1797897246114 普通用户 普通用户 2026-12-22 07:54:06 移除" [ref=e215]:
+                - cell "pw_0_1797897246114" [ref=e216]:
+                  - generic [ref=e217]: pw_0_1797897246114
+                - cell "pw_user_0_1797897246114" [ref=e218]:
+                  - generic [ref=e219]: pw_user_0_1797897246114
                 - cell "普通用户 普通用户" [ref=e220]:
                   - generic [ref=e221]:
                     - combobox [ref=e222] [cursor=pointer]:
@@ -265,15 +265,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e223] [cursor=pointer]
-                - cell "2026-12-17 07:40:17" [ref=e224]:
-                  - generic [ref=e225]: 2026-12-17 07:40:17
+                - cell "2026-12-22 07:54:06" [ref=e224]:
+                  - generic [ref=e225]: 2026-12-22 07:54:06
                 - cell "移除" [ref=e226]:
                   - button "移除" [ref=e228] [cursor=pointer]
-              - row "pw_0_1797464418944 pw_user_0_1797464418944 普通用户 普通用户 2026-12-17 07:40:19 移除" [ref=e229]:
-                - cell "pw_0_1797464418944" [ref=e230]:
-                  - generic [ref=e231]: pw_0_1797464418944
-                - cell "pw_user_0_1797464418944" [ref=e232]:
-                  - generic [ref=e233]: pw_user_0_1797464418944
+              - row "pw_0_1797897247253 pw_user_0_1797897247253 普通用户 普通用户 2026-12-22 07:54:07 移除" [ref=e229]:
+                - cell "pw_0_1797897247253" [ref=e230]:
+                  - generic [ref=e231]: pw_0_1797897247253
+                - cell "pw_user_0_1797897247253" [ref=e232]:
+                  - generic [ref=e233]: pw_user_0_1797897247253
                 - cell "普通用户 普通用户" [ref=e234]:
                   - generic [ref=e235]:
                     - combobox [ref=e236] [cursor=pointer]:
@@ -282,15 +282,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e237] [cursor=pointer]
-                - cell "2026-12-17 07:40:19" [ref=e238]:
-                  - generic [ref=e239]: 2026-12-17 07:40:19
+                - cell "2026-12-22 07:54:07" [ref=e238]:
+                  - generic [ref=e239]: 2026-12-22 07:54:07
                 - cell "移除" [ref=e240]:
                   - button "移除" [ref=e242] [cursor=pointer]
-              - row "pw_0_1797464434484 pw_user_0_1797464434484 普通用户 普通用户 2026-12-17 07:40:34 移除" [ref=e243]:
-                - cell "pw_0_1797464434484" [ref=e244]:
-                  - generic [ref=e245]: pw_0_1797464434484
-                - cell "pw_user_0_1797464434484" [ref=e246]:
-                  - generic [ref=e247]: pw_user_0_1797464434484
+              - row "pw_0_1797897256934 pw_user_0_1797897256934 普通用户 普通用户 2026-12-22 07:54:16 移除" [ref=e243]:
+                - cell "pw_0_1797897256934" [ref=e244]:
+                  - generic [ref=e245]: pw_0_1797897256934
+                - cell "pw_user_0_1797897256934" [ref=e246]:
+                  - generic [ref=e247]: pw_user_0_1797897256934
                 - cell "普通用户 普通用户" [ref=e248]:
                   - generic [ref=e249]:
                     - combobox [ref=e250] [cursor=pointer]:
@@ -299,15 +299,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e251] [cursor=pointer]
-                - cell "2026-12-17 07:40:34" [ref=e252]:
-                  - generic [ref=e253]: 2026-12-17 07:40:34
+                - cell "2026-12-22 07:54:16" [ref=e252]:
+                  - generic [ref=e253]: 2026-12-22 07:54:16
                 - cell "移除" [ref=e254]:
                   - button "移除" [ref=e256] [cursor=pointer]
-              - row "pw_0_1797464435708 pw_user_0_1797464435708 普通用户 普通用户 2026-12-17 07:40:36 移除" [ref=e257]:
-                - cell "pw_0_1797464435708" [ref=e258]:
-                  - generic [ref=e259]: pw_0_1797464435708
-                - cell "pw_user_0_1797464435708" [ref=e260]:
-                  - generic [ref=e261]: pw_user_0_1797464435708
+              - row "pw_0_1797897257732 pw_user_0_1797897257732 普通用户 普通用户 2026-12-22 07:54:18 移除" [ref=e257]:
+                - cell "pw_0_1797897257732" [ref=e258]:
+                  - generic [ref=e259]: pw_0_1797897257732
+                - cell "pw_user_0_1797897257732" [ref=e260]:
+                  - generic [ref=e261]: pw_user_0_1797897257732
                 - cell "普通用户 普通用户" [ref=e262]:
                   - generic [ref=e263]:
                     - combobox [ref=e264] [cursor=pointer]:
@@ -316,15 +316,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e265] [cursor=pointer]
-                - cell "2026-12-17 07:40:36" [ref=e266]:
-                  - generic [ref=e267]: 2026-12-17 07:40:36
+                - cell "2026-12-22 07:54:18" [ref=e266]:
+                  - generic [ref=e267]: 2026-12-22 07:54:18
                 - cell "移除" [ref=e268]:
                   - button "移除" [ref=e270] [cursor=pointer]
-              - row "pw_0_1797464437283 pw_user_0_1797464437283 普通用户 普通用户 2026-12-17 07:40:38 移除" [ref=e271]:
-                - cell "pw_0_1797464437283" [ref=e272]:
-                  - generic [ref=e273]: pw_0_1797464437283
-                - cell "pw_user_0_1797464437283" [ref=e274]:
-                  - generic [ref=e275]: pw_user_0_1797464437283
+              - row "pw_0_1797897258666 pw_user_0_1797897258666 普通用户 普通用户 2026-12-22 07:54:19 移除" [ref=e271]:
+                - cell "pw_0_1797897258666" [ref=e272]:
+                  - generic [ref=e273]: pw_0_1797897258666
+                - cell "pw_user_0_1797897258666" [ref=e274]:
+                  - generic [ref=e275]: pw_user_0_1797897258666
                 - cell "普通用户 普通用户" [ref=e276]:
                   - generic [ref=e277]:
                     - combobox [ref=e278] [cursor=pointer]:
@@ -333,15 +333,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e279] [cursor=pointer]
-                - cell "2026-12-17 07:40:38" [ref=e280]:
-                  - generic [ref=e281]: 2026-12-17 07:40:38
+                - cell "2026-12-22 07:54:19" [ref=e280]:
+                  - generic [ref=e281]: 2026-12-22 07:54:19
                 - cell "移除" [ref=e282]:
                   - button "移除" [ref=e284] [cursor=pointer]
-              - row "pw_0_1797464439651 pw_user_0_1797464439651 普通用户 普通用户 2026-12-17 07:40:40 移除" [ref=e285]:
-                - cell "pw_0_1797464439651" [ref=e286]:
-                  - generic [ref=e287]: pw_0_1797464439651
-                - cell "pw_user_0_1797464439651" [ref=e288]:
-                  - generic [ref=e289]: pw_user_0_1797464439651
+              - row "pw_0_1797897260456 pw_user_0_1797897260456 普通用户 普通用户 2026-12-22 07:54:20 移除" [ref=e285]:
+                - cell "pw_0_1797897260456" [ref=e286]:
+                  - generic [ref=e287]: pw_0_1797897260456
+                - cell "pw_user_0_1797897260456" [ref=e288]:
+                  - generic [ref=e289]: pw_user_0_1797897260456
                 - cell "普通用户 普通用户" [ref=e290]:
                   - generic [ref=e291]:
                     - combobox [ref=e292] [cursor=pointer]:
@@ -350,15 +350,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e293] [cursor=pointer]
-                - cell "2026-12-17 07:40:40" [ref=e294]:
-                  - generic [ref=e295]: 2026-12-17 07:40:40
+                - cell "2026-12-22 07:54:20" [ref=e294]:
+                  - generic [ref=e295]: 2026-12-22 07:54:20
                 - cell "移除" [ref=e296]:
                   - button "移除" [ref=e298] [cursor=pointer]
-              - row "pw_0_1797464442568 pw_user_0_1797464442568 普通用户 普通用户 2026-12-17 07:40:43 移除" [ref=e299]:
-                - cell "pw_0_1797464442568" [ref=e300]:
-                  - generic [ref=e301]: pw_0_1797464442568
-                - cell "pw_user_0_1797464442568" [ref=e302]:
-                  - generic [ref=e303]: pw_user_0_1797464442568
+              - row "pw_0_1797897262022 pw_user_0_1797897262022 普通用户 普通用户 2026-12-22 07:54:22 移除" [ref=e299]:
+                - cell "pw_0_1797897262022" [ref=e300]:
+                  - generic [ref=e301]: pw_0_1797897262022
+                - cell "pw_user_0_1797897262022" [ref=e302]:
+                  - generic [ref=e303]: pw_user_0_1797897262022
                 - cell "普通用户 普通用户" [ref=e304]:
                   - generic [ref=e305]:
                     - combobox [ref=e306] [cursor=pointer]:
@@ -367,15 +367,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e307] [cursor=pointer]
-                - cell "2026-12-17 07:40:43" [ref=e308]:
-                  - generic [ref=e309]: 2026-12-17 07:40:43
+                - cell "2026-12-22 07:54:22" [ref=e308]:
+                  - generic [ref=e309]: 2026-12-22 07:54:22
                 - cell "移除" [ref=e310]:
                   - button "移除" [ref=e312] [cursor=pointer]
-              - row "pw_0_1797464444935_other pw_user_0_1797464444935 普通用户 普通用户 2026-12-17 07:40:44 移除" [ref=e313]:
-                - cell "pw_0_1797464444935_other" [ref=e314]:
-                  - generic [ref=e315]: pw_0_1797464444935_other
-                - cell "pw_user_0_1797464444935" [ref=e316]:
-                  - generic [ref=e317]: pw_user_0_1797464444935
+              - row "pw_0_1797897263398_other pw_user_0_1797897263398 普通用户 普通用户 2026-12-22 07:54:23 移除" [ref=e313]:
+                - cell "pw_0_1797897263398_other" [ref=e314]:
+                  - generic [ref=e315]: pw_0_1797897263398_other
+                - cell "pw_user_0_1797897263398" [ref=e316]:
+                  - generic [ref=e317]: pw_user_0_1797897263398
                 - cell "普通用户 普通用户" [ref=e318]:
                   - generic [ref=e319]:
                     - combobox [ref=e320] [cursor=pointer]:
@@ -384,15 +384,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e321] [cursor=pointer]
-                - cell "2026-12-17 07:40:44" [ref=e322]:
-                  - generic [ref=e323]: 2026-12-17 07:40:44
+                - cell "2026-12-22 07:54:23" [ref=e322]:
+                  - generic [ref=e323]: 2026-12-22 07:54:23
                 - cell "移除" [ref=e324]:
                   - button "移除" [ref=e326] [cursor=pointer]
-              - row "pw_0_1797464444935 pw_user_0_1797464444935 普通用户 普通用户 2026-12-17 07:40:44 移除" [ref=e327]:
-                - cell "pw_0_1797464444935" [ref=e328]:
-                  - generic [ref=e329]: pw_0_1797464444935
-                - cell "pw_user_0_1797464444935" [ref=e330]:
-                  - generic [ref=e331]: pw_user_0_1797464444935
+              - row "pw_0_1797897263398 pw_user_0_1797897263398 普通用户 普通用户 2026-12-22 07:54:23 移除" [ref=e327]:
+                - cell "pw_0_1797897263398" [ref=e328]:
+                  - generic [ref=e329]: pw_0_1797897263398
+                - cell "pw_user_0_1797897263398" [ref=e330]:
+                  - generic [ref=e331]: pw_user_0_1797897263398
                 - cell "普通用户 普通用户" [ref=e332]:
                   - generic [ref=e333]:
                     - combobox [ref=e334] [cursor=pointer]:
@@ -401,15 +401,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e335] [cursor=pointer]
-                - cell "2026-12-17 07:40:44" [ref=e336]:
-                  - generic [ref=e337]: 2026-12-17 07:40:44
+                - cell "2026-12-22 07:54:23" [ref=e336]:
+                  - generic [ref=e337]: 2026-12-22 07:54:23
                 - cell "移除" [ref=e338]:
                   - button "移除" [ref=e340] [cursor=pointer]
-              - row "pw_0_1797464453837 pw_user_0_1797464453837 普通用户 普通用户 2026-12-17 07:40:54 移除" [ref=e341]:
-                - cell "pw_0_1797464453837" [ref=e342]:
-                  - generic [ref=e343]: pw_0_1797464453837
-                - cell "pw_user_0_1797464453837" [ref=e344]:
-                  - generic [ref=e345]: pw_user_0_1797464453837
+              - row "pw_0_1797897268428 pw_user_0_1797897268428 普通用户 普通用户 2026-12-22 07:54:28 移除" [ref=e341]:
+                - cell "pw_0_1797897268428" [ref=e342]:
+                  - generic [ref=e343]: pw_0_1797897268428
+                - cell "pw_user_0_1797897268428" [ref=e344]:
+                  - generic [ref=e345]: pw_user_0_1797897268428
                 - cell "普通用户 普通用户" [ref=e346]:
                   - generic [ref=e347]:
                     - combobox [ref=e348] [cursor=pointer]:
@@ -418,15 +418,15 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e349] [cursor=pointer]
-                - cell "2026-12-17 07:40:54" [ref=e350]:
-                  - generic [ref=e351]: 2026-12-17 07:40:54
+                - cell "2026-12-22 07:54:28" [ref=e350]:
+                  - generic [ref=e351]: 2026-12-22 07:54:28
                 - cell "移除" [ref=e352]:
                   - button "移除" [ref=e354] [cursor=pointer]
-              - row "pw_0_1797464455666 pw_user_0_1797464455666 普通用户 普通用户 2026-12-17 07:40:56 移除" [ref=e355]:
-                - cell "pw_0_1797464455666" [ref=e356]:
-                  - generic [ref=e357]: pw_0_1797464455666
-                - cell "pw_user_0_1797464455666" [ref=e358]:
-                  - generic [ref=e359]: pw_user_0_1797464455666
+              - row "pw_0_1797897269423 pw_user_0_1797897269423 普通用户 普通用户 2026-12-22 07:54:29 移除" [ref=e355]:
+                - cell "pw_0_1797897269423" [ref=e356]:
+                  - generic [ref=e357]: pw_0_1797897269423
+                - cell "pw_user_0_1797897269423" [ref=e358]:
+                  - generic [ref=e359]: pw_user_0_1797897269423
                 - cell "普通用户 普通用户" [ref=e360]:
                   - generic [ref=e361]:
                     - combobox [ref=e362] [cursor=pointer]:
@@ -435,8 +435,8 @@ Call log:
                       - option "开发运维"
                       - option "普通用户" [selected]
                     - button "普通用户" [ref=e363] [cursor=pointer]
-                - cell "2026-12-17 07:40:56" [ref=e364]:
-                  - generic [ref=e365]: 2026-12-17 07:40:56
+                - cell "2026-12-22 07:54:29" [ref=e364]:
+                  - generic [ref=e365]: 2026-12-22 07:54:29
                 - cell "移除" [ref=e366]:
                   - button "移除" [ref=e368] [cursor=pointer]
         - generic [ref=e370]:
