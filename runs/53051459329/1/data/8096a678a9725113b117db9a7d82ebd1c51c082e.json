@@ -1,0 +1,76 @@
+{
+  "before": {
+    "colors": [
+      {
+        "color": "rgb(161, 199, 175)",
+        "background": "rgb(35, 53, 43)",
+        "inline": "border-color: var(--theme-green-border, #1a1a1a); background: var(--theme-green-bg, #fff); color: var(--theme-green, #1a1a1a);"
+      },
+      {
+        "color": "rgb(238, 234, 228)",
+        "background": "rgba(77, 140, 87, 0.094)",
+        "inline": "border-color: rgb(77, 140, 87); background: rgba(77, 140, 87, 0.094); color: var(--theme-text, #1a1a1a);"
+      },
+      {
+        "color": "rgb(238, 234, 228)",
+        "background": "rgb(37, 38, 41)",
+        "inline": "border-color: var(--theme-border-strong, #fff); background: var(--theme-raised, #1a1a1a); color: var(--theme-text, #fff);"
+      }
+    ],
+    "theme": "dark",
+    "preference": "dark"
+  },
+  "after": {
+    "colors": [
+      {
+        "color": "rgb(161, 199, 175)",
+        "background": "rgb(35, 53, 43)",
+        "inline": "border-color: var(--theme-green-border, #1a1a1a); background: var(--theme-green-bg, #fff); color: var(--theme-green, #1a1a1a);"
+      },
+      {
+        "color": "rgb(238, 234, 228)",
+        "background": "rgba(77, 140, 87, 0.094)",
+        "inline": "border-color: rgb(77, 140, 87); background: rgba(77, 140, 87, 0.094); color: var(--theme-text, #1a1a1a);"
+      },
+      {
+        "color": "rgb(238, 234, 228)",
+        "background": "rgb(37, 38, 41)",
+        "inline": "border-color: var(--theme-border-strong, #fff); background: var(--theme-raised, #1a1a1a); color: var(--theme-text, #fff);"
+      }
+    ],
+    "theme": "dark",
+    "preference": "dark"
+  },
+  "results": [
+    {
+      "name": "START",
+      "cloneStyle": {
+        "color": "rgb(26, 26, 26)",
+        "background": "rgb(255, 255, 255)"
+      },
+      "black": 143,
+      "white": 34548,
+      "gray": 2
+    },
+    {
+      "name": "MatMul",
+      "cloneStyle": {
+        "color": "rgb(26, 26, 26)",
+        "background": "rgba(77, 140, 87, 0.094)"
+      },
+      "black": 152,
+      "white": 0,
+      "gray": 0
+    },
+    {
+      "name": "END",
+      "cloneStyle": {
+        "color": "rgb(255, 255, 255)",
+        "background": "rgb(26, 26, 26)"
+      },
+      "black": 34673,
+      "white": 108,
+      "gray": 0
+    }
+  ]
+}
